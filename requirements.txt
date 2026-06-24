@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+joblib
+matplotlib
+black
+soccerdata
+beautifulsoup4
